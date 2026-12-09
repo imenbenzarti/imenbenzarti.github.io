@@ -19,7 +19,7 @@ description: Postdoctoral researchers, graduate students and collaborators.
 * **Fatma Ben Moussa**: BPMN and large language models
 * **Julien Cardinal**: quantum software engineering
 
-## Collaborators
-Walid Maalej (University of Hamburg), Shaukat Ali (Simula / OsloMet), Ghizlane El Boussaidi (ÉTS), Amel Bennaceur (The Open University), Leonardo Ranaldi, Sotirios Liaskos (York University), Manel Abdellatif (ÉTS), Hafedh Mili (UQAM), Sihem Ben Sassi (ENSI).
+<!--## Collaborators
+Walid Maalej (University of Hamburg), Shaukat Ali (Simula / OsloMet), Ghizlane El Boussaidi (ÉTS), Amel Bennaceur (The Open University), Hafedh Mili (UQAM), Sihem Ben Sassi (ENSI).-->
 
 Interested in joining? See [Join us](/join/).
