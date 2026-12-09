@@ -1,0 +1,59 @@
+# Team members shown on the Team page.
+#
+# To add a photo: upload a square-ish photo to images/team/ (for example images/team/narjes-bessghaier.jpg),
+# then write its path after `photo:`. Without a photo, the card shows the person's initials.
+#
+# Fields: name (required), degree (PhD, MSc, Postdoc...), topic, photo, link (personal page or LinkedIn, optional)
+
+postdocs:
+  - name: Narjes Bessghaier
+    degree: Postdoc
+    topic: Experience requirements empirical pipeline
+    photo:
+    link:
+
+students:
+  - name: Nour Elhouda Boussandel
+    degree: PhD
+    topic: Telecom fraud detection (NSERC Alliance)
+    photo:
+    link:
+
+  - name: Wissal Loussaief
+    degree: PhD
+    topic: TUTOR-STABLE, co-supervised with Sihem Ben Sassi (ENSI) and Nacim Yanes
+    photo:
+    link:
+
+  - name: Andrew Chedid
+    degree: MSc
+    topic: Requirements for hybrid quantum and agentic optimization loops
+    photo:
+    link:
+
+  - name: Chaima Aouichi
+    degree: # To check: PhD or MSc
+    topic: Safety of coding agents (SafeAgent)
+    photo:
+    link:
+
+  - name: Abir Trabelsi
+    degree: # To check: PhD or MSc
+    topic: From business problems to AI solutions, ATPAssist
+    photo:
+    link:
+
+  - name: Fatma Ben Moussa
+    degree: # To check: PhD or MSc
+    topic: BPMN and large language models
+    photo:
+    link:
+
+  - name: Julien Cardinal
+    degree: # To check: PhD or MSc
+    topic: Quantum software engineering
+    photo:
+    link:
+
+# Add graduates here as they finish; the section appears automatically once it has someone.
+alumni:

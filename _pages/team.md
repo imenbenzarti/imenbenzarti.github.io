@@ -4,20 +4,24 @@ title: Team
 permalink: /team/
 description: Postdoctoral researchers, graduate students and collaborators.
 ---
-<!-- Update this list each term. Add an alumni section as students graduate. -->
+<!-- The people below are listed in _data/team.yml. Edit that file to add someone or a photo. -->
 
 ## Postdoctoral researchers
-* **Narjes Bessghaier**: experience requirements empirical pipeline
+<div class="team-grid">
+{% for member in site.data.team.postdocs %}{% include team-member.html member=member %}{% endfor %}
+</div>
 
 ## Graduate students
-<!-- To check: split into PhD and MSc and confirm each topic. -->
-* **Nour Elhouda Boussandel** (PhD): telecom fraud detection (NSERC Alliance)
-* **Wissal Loussaief** (PhD): TUTOR-STABLE, co-supervised with Sihem Ben Sassi (ENSI) and Nacim Yanes
-* **Andrew Chedid** (MSc): requirements for hybrid quantum and agentic optimization loops
-* **Chaima Aouichi**: safety of coding agents (SafeAgent)
-* **Abir Trabelsi**: from business problems to AI solutions, ATPAssist
-* **Fatma Ben Moussa**: BPMN and large language models
-* **Julien Cardinal**: quantum software engineering
+<div class="team-grid">
+{% for member in site.data.team.students %}{% include team-member.html member=member %}{% endfor %}
+</div>
+
+{% if site.data.team.alumni.size > 0 %}
+## Alumni
+<div class="team-grid">
+{% for member in site.data.team.alumni %}{% include team-member.html member=member %}{% endfor %}
+</div>
+{% endif %}
 
 <!--## Collaborators
 Walid Maalej (University of Hamburg), Shaukat Ali (Simula / OsloMet), Ghizlane El Boussaidi (ÉTS), Amel Bennaceur (The Open University), Hafedh Mili (UQAM), Sihem Ben Sassi (ENSI).-->
