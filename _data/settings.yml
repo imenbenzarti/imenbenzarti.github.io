@@ -61,7 +61,7 @@ sidebar:
 
 # Social Links (icons from https://fontawesome.com/icons)
 social:
-- {icon: "fa-brands fa-github", name: "GitHub", link: "https://github.com/imenBen"}
+- {icon: "fa-brands fa-github", name: "GitHub", link: "https://github.com/imenbenzarti"}
 - {icon: "fa-solid fa-building-columns", name: "ÉTS", link: "https://www.etsmtl.ca/"}
 # TODO: add your links, then uncomment
 # - {icon: "fa-solid fa-envelope", name: "Email", link: "mailto:you@etsmtl.ca"}

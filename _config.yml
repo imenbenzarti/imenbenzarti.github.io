@@ -2,7 +2,7 @@
 # General Site Settings
 # Site text (name, menu, intro, news) lives in _data/settings.yml.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://imenben.github.io" # the base hostname & protocol for your site
+url: "https://imenbenzarti.github.io" # the base hostname & protocol for your site
 
 
 #-------------------------------

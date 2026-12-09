@@ -1,4 +1,4 @@
-# imenben.github.io
+# imenbenzarti.github.io
 
 Personal academic website of Imen Benzarti, built with Jekyll and the Baleon theme by Artem Sheludko. GitHub Pages builds and hosts it.
 
