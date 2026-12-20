@@ -1,0 +1,27 @@
+# Previous teaching, from the CCV. Newest first.
+- institution: Université du Québec à Montréal (UQAM), Department of Computer Science
+  role: Lecturer
+  period: 2017–2022
+  courses:
+    - "INF5153: Software Engineering: Design (Fall 2020, Fall 2021, Winter 2022)"
+    - "INF1256: Object-Oriented Programming (Fall 2017)"
+- institution: ESG UQAM, Department of Analytics, Operations and Information Technology
+  role: Lecturer
+  period: 2022
+  courses:
+    - "Introduction to Programming in Mechanical Engineering (Winter 2022)"
+- institution: École de technologie supérieure (ÉTS), General Education Service
+  role: Lecturer
+  period: 2018
+  courses:
+    - "INF0326: Introduction to Programming in Mechanical Engineering (Fall 2018)"
+- institution: Université du Québec à Montréal (UQAM), Department of Computer Science
+  role: Teaching assistant
+  period: 2014–2019
+- institution: École supérieure privée d'ingénierie et de technologie (ESPRIT), Tunisia
+  role: Teaching professor and head of the Web pedagogical unit
+  period: 2010–2013
+  courses:
+    - Object-Oriented Design and Programming
+    - Web Services
+    - Service-Oriented Applications

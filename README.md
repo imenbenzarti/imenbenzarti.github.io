@@ -9,9 +9,10 @@ Personal academic website of Imen Benzarti, built with Jekyll and the Baleon the
 | Name, intro, menu, social links, **News** | `_data/settings.yml` |
 | Research projects (home page shows `featured: true`) | `_projects/` |
 | Publications | `_publications/` (one file per paper) |
-| Courses | `_teaching/` |
+| Courses (current) | `_teaching/` |
+| Previous teaching | `_data/past_teaching.yml` |
 | Team members and their photos | `_data/team.yml` (photos go in `images/team/`) |
-| Join us, Community, CV, French page | `_pages/` |
+| Join us, Contact, French page | `_pages/` |
 | Blog posts | `_posts/` (name files `YYYY-MM-DD-title.md`) |
 | Tools page (hidden) | `_pages/tools.md`, set `published: true` and uncomment the menu item |
 

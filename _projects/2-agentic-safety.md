@@ -5,12 +5,19 @@ permalink: /research/agentic-safety/
 image: '/images/research/agentic-safety.svg'
 featured: true
 order: 2
-description: Specifying and assuring the safety of AI agents that write code, call APIs and take decisions.
+description: The software engineering challenges of increasingly autonomous AI systems, with a focus on safety, trustworthiness, human oversight and alignment with human intentions.
 ---
 
-**The question.** AI agents now write code, call APIs and take decisions on our behalf. How do we specify what they must never do, detect when they drift, and give evidence that they are safe enough to deploy?
+My research investigates the software engineering challenges introduced by increasingly autonomous AI systems, with a particular focus on safety, trustworthiness, human oversight, and alignment with human intentions.
 
-**Why it matters.** Without clear requirements and safety guarantees, agent failures are hard to anticipate and harder to attribute. Software engineering needs new methods to bring safety assurance to systems whose behaviour is learned rather than programmed.
+## Research interests
+
+* Engineering trustworthy agentic systems
+* Safety and assurance of autonomous software
+* Human oversight and control
+* Responsible AI delegation
+* AI agent evaluation
+* Reliability of evolving intelligent systems
 
 ## Ongoing work
 

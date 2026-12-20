@@ -2,8 +2,10 @@
 layout: page
 title: Teaching
 permalink: /teaching/
-description: Courses taught by Imen Benzarti at ÉTS Montréal.
+description: Courses taught by Imen Benzarti.
 ---
+<h2>Current courses</h2>
+
 <p>I teach at the École de technologie supérieure (ÉTS) in Montréal, in the Department of Software Engineering and IT. My courses are being adapted to the era of large language models.</p>
 
 {% assign courses = site.teaching | sort: 'order' %}
@@ -14,3 +16,18 @@ description: Courses taught by Imen Benzarti at ÉTS Montréal.
   <p>{{ course.content | markdownify | strip_html | truncatewords: 40 }}</p>
 </div>
 {% endfor %}
+
+{% if site.data.past_teaching.size > 0 %}
+<h2>Previous teaching</h2>
+{% for item in site.data.past_teaching %}
+<div class="publication">
+  <h3 class="publication__title">{{ item.institution }}</h3>
+  <p class="publication__venue">{{ item.role }}, {{ item.period }}</p>
+  {% if item.courses %}
+  <ul>
+    {% for c in item.courses %}<li>{{ c }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+</div>
+{% endfor %}
+{% endif %}

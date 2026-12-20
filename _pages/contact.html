@@ -8,19 +8,22 @@ description: Get in touch with Imen Benzarti.
   <p class="contact-description">{{ site.data.settings.contact.description }}</p>
 {% endif %}
 
-{% if site.data.settings.contact.formspree_id %}
-<form class="contact-form" action="https://formspree.io/f/{{ site.data.settings.contact.formspree_id }}" method="POST">
+{% if site.data.settings.contact.email %}
+<form class="contact-form" action="https://formsubmit.co/{{ site.data.settings.contact.email }}" method="POST">
+  <input type="hidden" name="_subject" value="New message from imenbenzarti.github.io">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
   <div class="form__group">
     <label class="form__label screen-reader-text" for="form-name">Your Name</label>
     <input class="form__input" id="form-name" type="text" name="name" placeholder="Your name" required>
   </div>
   <div class="form__group">
     <label class="form__label screen-reader-text" for="form-email">Your Email</label>
-    <input class="form__input" id="form-email" type="email" name="_replyto" placeholder="Your email" required>
+    <input class="form__input" id="form-email" type="email" name="email" placeholder="Your email" required>
   </div>
   <div class="form__group">
     <label class="form__label screen-reader-text" for="form-text">Your Message</label>
-    <textarea class="form__input" id="form-text" name="text" rows="8" placeholder="Your message" required></textarea>
+    <textarea class="form__input" id="form-text" name="message" rows="8" placeholder="Your message" required></textarea>
   </div>
   <div class="form__group">
     <button class="button button--accent" type="submit">Send Message</button>

@@ -23,7 +23,7 @@
         <h1 class="sidebar__title">{{ site.data.settings.sidebar.sidebar_title }}</h1>
       {% endif %}
       {% if site.data.settings.sidebar.sidebar_description %}
-        <p class="sidebar__description">{{ site.data.settings.sidebar.sidebar_description }}</p>
+        <div class="sidebar__description">{{ site.data.settings.sidebar.sidebar_description | markdownify }}</div>
       {% endif %}
     </div>
 

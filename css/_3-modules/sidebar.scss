@@ -110,6 +110,10 @@
   .sidebar__description {
     margin-bottom: 0;
     color: var(--text-alt-color);
+
+    p:last-child {
+      margin-bottom: 0;
+    }
   }
 }
 

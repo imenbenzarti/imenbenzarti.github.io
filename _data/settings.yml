@@ -21,14 +21,8 @@ menu_settings:
       url: '/team/'
     - title: 'Blog'
       url: '/blog/'
-    - title: 'More'
-      submenu:
-        - title: 'CV'
-          url: '/cv/'
-        - title: 'Community'
-          url: '/community/'
-        - title: 'Contact'
-          url: '/contact/'
+    - title: 'Contact'
+      url: '/contact/'
     # Hidden for now. To show it, uncomment these two lines and set `published: true` in _pages/tools.md.
     # - title: 'Tools'
     #   url: '/tools/'
@@ -56,15 +50,20 @@ author:
 # Sidebar Section Settings
 sidebar:
   sidebar_title: Engineering software that <em>respects</em> people. # You can add an 'em' element to highlight text.
-  sidebar_description: I am an Associate Professor in the Department of Software Engineering and IT at the École de technologie supérieure (ÉTS) in Montréal, and a member of the SOFEESS and LATECE labs. I work in requirements engineering, treating human values and safety as first-class, verifiable requirements, from AI agents to quantum systems.
+  # Separate paragraphs with a blank line.
+  sidebar_description: |
+    I am an Associate Professor in the Department of Software Engineering and IT at École de technologie supérieure (ÉTS), Montréal.
+
+    My research lies at the intersection of requirements engineering, human-centered software engineering, and trustworthy artificial intelligence. I investigate how increasingly intelligent and autonomous software systems can support human needs, preserve human agency, and empower individuals while remaining safe and aligned with human intentions.
+
+    I am particularly interested in bridging software engineering, human sciences, and AI to address emerging challenges in human–AI interaction and collaboration.
 
 
 # Social Links (icons from https://fontawesome.com/icons)
 social:
 - {icon: "fa-brands fa-github", name: "GitHub", link: "https://github.com/imenbenzarti"}
 - {icon: "fa-solid fa-building-columns", name: "ÉTS", link: "https://www.etsmtl.ca/"}
-# TODO: add your links, then uncomment
-# - {icon: "fa-solid fa-envelope", name: "Email", link: "mailto:you@etsmtl.ca"}
+- {icon: "fa-solid fa-envelope", name: "Email", link: "mailto:imen.benzarti@etsmtl.ca"}
 # - {icon: "fa-brands fa-google-scholar", name: "Google Scholar", link: "https://scholar.google.com/citations?user=..."}
 # - {icon: "fa-brands fa-orcid", name: "ORCID", link: "https://orcid.org/..."}
 # - {icon: "fa-brands fa-linkedin", name: "LinkedIn", link: "https://www.linkedin.com/in/..."}
@@ -134,10 +133,10 @@ mailchimp:
 
 #-------------------------------
 # Contact Form (Formspree, free for 50 messages per month)
-# 1. Create a free account at https://formspree.io and create a form.
-# 2. Copy the form ID (the part after /f/ in its endpoint, for example xyzabcd) below.
+# Messages are delivered by FormSubmit (https://formsubmit.co) to this address.
+# The first message sent triggers a one-time activation email to this address: click the link in it.
 contact:
-  formspree_id:
+  email: imen.benzarti@etsmtl.ca
   description: Questions about my research, collaborations or supervision? Send me a message and I will get back to you.
 
 
