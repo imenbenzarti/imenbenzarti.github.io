@@ -85,6 +85,8 @@ news:
   news_title: Latest <em>News</em>
 
 news_items:
+  - date: Dec 2026
+    text: Our systematic mapping study <em>Two Integration Pathways in Human-Centered Requirements Engineering</em> was accepted in the Journal of Systems and Software (JSS).
   - date: 2026
     text: Our paper <em>From Business Problems to AI Solutions</em> was accepted at the IEEE International Requirements Engineering Conference (RE'26), held at ÉTS in Montréal.
   - date: 2026
