@@ -4,7 +4,7 @@ title: Publications
 permalink: /publications/
 description: Peer-reviewed publications by Imen Benzarti and the team.
 ---
-{% assign groups = "journal:Journal Articles,conference:Conference Papers,workshop:Workshop Papers,other:Other" | split: "," %}
+{% assign groups = "journal:Journal Articles,conference:Conference Papers,workshop:Workshop Papers,chapter:Book Chapters,preprint:Preprints,other:Other" | split: "," %}
 {% assign sorted = site.publications | sort: 'year' | reverse %}
 {% for group in groups %}
   {% assign key = group | split: ":" | first %}
